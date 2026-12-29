@@ -73,16 +73,16 @@ public class Main {
 
     public static void main(String[] args) throws InterruptedException {
 
-        highScores = HighScoreList.loadFromFile("highscore.txt");
+        highScores = HighScoreList.loadFromFile("High-Score.txt");
 
         Menu menu = new Menu();
         int choice = menu.show(cn, highScores);
         if (choice == 3) System.exit(0);
 
-        maze = Maze.loadFromFile("maze.txt");
+        maze = Maze.loadFromFile("Maze.txt");
         scanRobotsFromMaze();
 
-        Input_System in = new Input_System(maze, input_q);
+        InputSystem in = new InputSystem(maze, input_q);
 
         play = new Player(maze, backpack);
         Main.Life = play.getLife();
@@ -329,7 +329,7 @@ public class Main {
             String name = sc.nextLine().trim();
             if (!name.isEmpty()) {
                 highScores.insert(name, Score);
-                highScores.saveToFile("highscore.txt");
+                highScores.saveToFile("High-Score.txt");
             }
         }
         System.exit(0);

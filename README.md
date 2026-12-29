@@ -88,7 +88,7 @@ java -cp "out;lib/Enigma-Edited2.jar" Main
 
 > On macOS/Linux replace `;` with `:` in the classpath.
 
-Make sure `maze.txt` and `highscore.txt` are in the working directory when you run.
+Make sure `Maze.txt` and `High-Score.txt` are in the working directory when you run.
 
 ### IntelliJ IDEA Setup
 
@@ -104,8 +104,8 @@ Make sure `maze.txt` and `highscore.txt` are in the working directory when you r
 ```
 Tree & Table/
 ├── README.md
-├── maze.txt                  # Initial maze layout (loaded at start)
-├── highscore.txt             # Default high score entries
+├── Maze.txt                  # Initial maze layout (loaded at start)
+├── High-Score.txt            # Default high score entries
 ├── lib/
 │   └── Enigma-Edited2.jar    # Enigma console library (do not modify)
 ├── src/
@@ -376,7 +376,7 @@ Simplified: A' + B + C'
 
 ## File Formats
 
-### `maze.txt`
+### `Maze.txt`
 
 ```
 #############################################
@@ -389,7 +389,7 @@ Simplified: A' + B + C'
 - Player `P` is placed at a random empty cell at game start.
 - All other game elements are placed dynamically via the input queue.
 
-### `highscore.txt`
+### `High-Score.txt`
 
 One entry per line, loaded into a doubly linked list and sorted descending:
 

@@ -5,7 +5,7 @@ import java.util.Scanner;
 
 /**
  * Doubly-linked list of high-score entries, kept sorted descending by score.
- * Loaded from / saved to highscore.txt.
+ * Loaded from / saved to High-Score.txt.
  */
 public class HighScoreList {
 

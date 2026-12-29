@@ -4,7 +4,7 @@ import java.util.Random;
 import static src.Main.maze;
 import static src.Main.robots;
 
-public class Input_System {
+public class InputSystem {
     static Random rnd = new Random();
 
     char[][] Maze;
@@ -13,7 +13,7 @@ public class Input_System {
     int Y =0;
     CircularQueue line;
 
-    public Input_System(char[][] maze1,CircularQueue cq){
+    public InputSystem(char[][] maze1,CircularQueue cq){
         Maze = maze1;
         line = cq;
     }
